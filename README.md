@@ -1,4 +1,4 @@
 *<h3>Year progress:</h3>*
 <!-- LOADING_BAR_START -->
-[███████████████████░] 99%
+[░░░░░░░░░░░░░░░░░░░░] 0%
 <!-- LOADING_BAR_END -->
